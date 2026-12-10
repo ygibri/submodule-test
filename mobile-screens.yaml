@@ -1,0 +1,446 @@
+# Screen names reported to analytics, grouped by module.
+# Generated from reported-screens.csv (unified_screen_name column).
+
+app:
+  - app_Splash
+  - system_Is_Down
+
+cards:
+  - cancel_Card
+  - cancel_Card_Approval
+  - card_Credit_Card_Settings
+  - cards_Basic_Transactions_Credit_Card_Activity
+  - cards_Basic_Transactions_Debit_Card_Activity
+  - cards_Basic_Transactions_External_Card_Activity
+  - cards_Card_Selection
+  - cards_Credit_Card_Budget
+  - cards_Credit_Debit_Card_Delivery
+  - cards_Credit_Order_Success_State
+  - cards_Extra_Details
+  - cards_Order_Credit_Bureau_Consent
+  - credit_Cards_Lobby
+  - credit_Cards_Lobby_Action_Approval_Info
+  - push_Provision_Apple_Pay
+  - push_Provision_Apple_Pay_Success
+  - subscriptions
+  - subscriptions_Zero
+
+chat:
+  - action_Search_Page
+  - banker_Chat
+  - chat_Intro
+  - david_Chat
+  - ella_Chat
+  - flow_Chat
+  - my_Tickets_View
+  - onboarding_Chat
+  - ticket_Handover_Chat
+  - video_Chat
+
+cheques:
+  - checks_Deposit_Details
+  - checks_Deposit_Preview
+  - checks_Loading_Data_Server
+  - cheque_Album_View
+  - cheque_Deposit_Details_Date_Picker
+  - cheque_Deposit_Scan_Back
+  - cheque_Deposit_Success
+  - cheque_Deposit_Summary
+  - cheque_Lobby_Chequebook_Actions
+  - cheques_Deposit
+  - cheques_Lobby
+  - movements_Cheque
+  - movements_Cheque_Gallery
+  - order_New_Cheque_Book
+  - order_New_Chequebook_Success
+
+common:
+  - address_Autocomplete
+  - calendar_Picker
+  - my_Messages_Open_Document
+  - open_Pdf
+  - oz_Web_View
+  - payments_Bank_Details_Choose_Bank
+
+crypto:
+  - crypto_Asset_Page
+  - crypto_Buy_Account_Selection  # template: crypto_{side}_Account_Selection
+  - crypto_Buy_Limit_Order_Placement  # template: crypto_{side}_{order_Type}_Order_Placement
+  - crypto_Buy_Limit_Order_Summary  # template: crypto_{side}_{order_Type}_Order_Summary
+  - crypto_Buy_Market_Order_Placement  # template: crypto_{side}_{order_Type}_Order_Placement
+  - crypto_Buy_Market_Order_Summary  # template: crypto_{side}_{order_Type}_Order_Summary
+  - crypto_Buy_Order_Type_Selection  # template: crypto_{side}_Order_Type_Selection
+  - crypto_Buy_Stop_Limit_Order_Placement  # template: crypto_{side}_{order_Type}_Order_Placement
+  - crypto_Buy_Stop_Limit_Order_Summary  # template: crypto_{side}_{order_Type}_Order_Summary
+  - crypto_Buy_Stop_Loss_Order_Placement  # template: crypto_{side}_{order_Type}_Order_Placement
+  - crypto_Buy_Stop_Loss_Order_Summary  # template: crypto_{side}_{order_Type}_Order_Summary
+  - crypto_Dms
+  - crypto_Lobby
+  - crypto_Onboarding
+  - crypto_Order_Details
+  - crypto_Order_History
+  - crypto_Order_Placed_Success_Viewed
+  - crypto_Sell_Account_Selection  # template: crypto_{side}_Account_Selection
+  - crypto_Sell_Limit_Order_Placement  # template: crypto_{side}_{order_Type}_Order_Placement
+  - crypto_Sell_Limit_Order_Summary  # template: crypto_{side}_{order_Type}_Order_Summary
+  - crypto_Sell_Market_Order_Placement  # template: crypto_{side}_{order_Type}_Order_Placement
+  - crypto_Sell_Market_Order_Summary  # template: crypto_{side}_{order_Type}_Order_Summary
+  - crypto_Sell_Order_Type_Selection  # template: crypto_{side}_Order_Type_Selection
+  - crypto_Sell_Stop_Limit_Order_Placement  # template: crypto_{side}_{order_Type}_Order_Placement
+  - crypto_Sell_Stop_Limit_Order_Summary  # template: crypto_{side}_{order_Type}_Order_Summary
+  - crypto_Sell_Stop_Loss_Order_Placement  # template: crypto_{side}_{order_Type}_Order_Placement
+  - crypto_Sell_Stop_Loss_Order_Summary  # template: crypto_{side}_{order_Type}_Order_Summary
+  - crypto_Store
+
+dashboard:
+  - activation_Engine_Feature
+  - activation_Engine_Fill_Profile
+  - dashboard
+  - notification_Center
+
+fcy:
+  - fcy_Auto_Fx_Reconversion
+  - fcy_Lobby
+  - fcy_Main
+  - fcy_Review_Details
+  - fcy_Summary_Success
+  - fcy_Switch_Currency
+  - movements_Extra_Details_Fcy
+
+limits:
+  - credit_Bureau_Expiry_Date_Will_Be_Executed_Date_Picker
+  - limits_Credit_Bureau_Consent
+  - limits_Credit_Bureau_Expiry_Date_Will_Be_Executed
+  - limits_Credit_Bureau_Expiry_Date_Wont_Be_Executed
+  - limits_Credit_Card
+  - limits_Lobby
+  - limits_Od_Limit_Success
+  - limits_Od_Limit_Summary_Page
+
+loans:
+  - account_Loans_Joint_Chapters_Approver
+  - account_Loans_Joint_Chapters_Initiator
+  - loan_Repayment_Amount
+  - loans_Calculator
+  - loans_Category
+  - loans_Credit_Bureau
+  - loans_Input_Amount
+  - loans_Loading_Data_Server
+  - loans_Loan_Page
+  - loans_Loan_Referral_Rejection
+  - loans_Loan_Rejection
+  - loans_Lobby
+  - loans_Repayment_Summary
+  - loans_Repayments
+  - loans_Success_State_Business_Day
+  - loans_Summary
+  - loans_Summary_Terms_Of_Employment
+
+login:
+  - choose_Password
+  - confirm_Recovery_Code
+  - identifying_Details
+  - idm_Create_Password
+  - idm_Full_Login
+  - idm_Otp_Mail
+  - idm_Otp_Phone
+  - idm_Phone_Number
+  - idm_Quick_Login
+  - idm_Who_Can_Open
+  - intro
+  - onboarding_Email
+  - onboarding_Joint_Account_Id_Confirmation
+  - onboarding_Joint_Account_Invitation_Not_Ready
+  - onboarding_Joint_Account_Multiple_Invitations
+  - onboarding_Joint_Account_Single_Invitation
+  - onboarding_Push_Notification_Confirmation
+  - otp_Mfa
+  - recovery_Code
+  - reset_Password_Error
+
+mandates:
+  - account_Billing_Permission_Lobby
+  - mandate_Search
+  - mandate_Terms_And_Condition
+  - mandates_Create_Mandate
+  - mandates_Mandate_Page
+
+mobility:
+  - mobility_Bank_Details
+  - mobility_Bank_Details_Joint_Account
+  - mobility_Bank_Details_Joint_Account_Owners
+  - mobility_Checks
+  - mobility_Confirmations
+  - mobility_End_Date
+  - mobility_End_Immediate
+  - mobility_Forbidden_Accounts
+  - mobility_Intro_1
+  - mobility_Intro_2
+  - mobility_Intro_3
+  - mobility_Joint_Account_Approval
+  - mobility_More_Info
+  - mobility_Open_Banking
+  - mobility_Products
+  - mobility_Savings
+  - mobility_Status
+  - mobility_Status_Details
+  - mobility_Summary
+  - mobility_Summary_Joint_Account
+
+movements:
+  - "categories_{category_Name}"  # dynamic: part of the name is set at runtime
+  - choose_Category
+  - default_Cashblock_Extra_Detail
+  - default_Movement_Extra_Detail
+  - movements
+  - movements_Excel_Download
+  - movements_Extra_Details_Transfer
+  - movements_Filter
+  - search_Categories
+
+my_wealth:
+  - my_Wealth_Lobby
+  - my_Wealth_Sells_Commission_Details
+
+onboarding:
+  - kyc_Countries_Selection
+  - kyc_Date_Picker
+  - kyc_Initiator
+  - kyc_Multi_Selection
+  - kyc_Numbers_Template
+  - kyc_Single_Selection
+  - kyc_Yes_Or_No_Question
+  - onboarding_Account_Credit_Limit
+  - onboarding_Audio_Recording_Error
+  - onboarding_Card_Delivery
+  - onboarding_Card_Delivery_Address_Autocomplete
+  - onboarding_Choose_Credit_Card
+  - onboarding_Choose_Plan
+  - onboarding_Confirmation_Post_Id_Scan
+  - onboarding_Connect_Open_Banking_Image
+  - onboarding_Connect_Open_Banking_Lottie
+  - onboarding_Credit_Bureau
+  - onboarding_Credit_Bureau_Expiry_Date_Will_Be_Executed
+  - onboarding_Credit_Bureau_Expiry_Date_Wont_Be_Executed
+  - onboarding_Credit_Card_Settings
+  - onboarding_Credit_Card_Settings_Channels
+  - onboarding_Credit_Limit_Consent
+  - onboarding_Customer_Support
+  - onboarding_Face_Scan
+  - onboarding_Face_Scan_Intro
+  - onboarding_Face_Scan_Max_Attempts_Threshold
+  - onboarding_Finish_Celebration
+  - onboarding_Foreign_Tax_Residency
+  - onboarding_Id_Max_Attempts_Threshold
+  - onboarding_Id_Picture_Confirmation
+  - onboarding_Invitee_Id_Mismatch
+  - onboarding_Israeli_Address
+  - onboarding_Joint_Account_Close_Account_Error
+  - onboarding_Joint_Account_Conditions_To_Invite
+  - onboarding_Joint_Account_Invitation_Summary
+  - onboarding_Joint_Account_Invitee_Account_Status
+  - onboarding_Joint_Account_Invitee_Declines_Joint_Invitation
+  - onboarding_Joint_Account_Invitee_Details
+  - onboarding_Joint_Account_Invitee_Phone_Number
+  - onboarding_Joint_Account_Inviter_Block
+  - onboarding_Legal_Conditions
+  - onboarding_Name_In_English
+  - onboarding_Open_Account_Message
+  - onboarding_Progress_Screen_Four
+  - onboarding_Progress_Screen_One
+  - onboarding_Progress_Screen_Three
+  - onboarding_Progress_Screen_Two
+  - onboarding_Returning_Resident
+  - onboarding_Scan_Id_Intro
+  - onboarding_Scan_Id_Intro_Reminder
+  - onboarding_Scan_Id_Scanner
+  - onboarding_Temporary_Outage
+  - onboarding_Us_Person
+  - onboarding_Usage_And_Privacy
+  - onboarding_Voice_Recorder
+  - onboarding_Voice_Recorder_Intro
+  - onboarding_Voice_Recorder_Max_Attempts_Threshold
+  - poor_Limits
+  - post_Onboarding
+  - privacy_Content_Details
+
+open_banking:
+  - open_Banking
+
+open_banking_out:
+  - open_Banking_Out_Account_Selection
+  - open_Banking_Out_Consent_Details
+  - open_Banking_Out_Information_Sharing_Consent
+  - open_Banking_Out_Information_Sharing_Consent_Loader
+  - open_Banking_Out_Lobby
+
+payments:
+  - bank_Details
+  - cancelled_Payments_Activities
+  - edit_Contact_Details
+  - end_Date
+  - future_Payment_Details
+  - future_Payment_Extra_Details
+  - individual_Contact_Page
+  - payment_Contact_List
+  - payment_Fast_Payment_Proxy_Choose_Identical_Details
+  - payment_Fast_Payment_Proxy_Intro
+  - payment_Initiation_Out
+  - payments_Lobby_Page
+  - payments_R2p_Bank_Details
+  - payments_R2p_Choose_Bank
+  - payments_R2p_Create_Amount
+  - payments_R2p_Create_Reason
+  - payments_R2p_Create_Recipient
+  - payments_R2p_Create_Summary
+  - payments_Recent_Activities
+  - payments_Schedule_Payment_Duration_Picker
+  - payments_Summary_Success
+  - r2p_Extra_Details
+  - r2p_In_Extra_Details
+  - r2p_Redirect
+  - review_Details
+  - schedule_Payment
+  - split_Installments_Calculator
+  - transfer_Amount
+  - transfer_Installment_Intro
+  - transfer_Installment_Summary
+
+pension:
+  - pension_Consent
+  - pension_Lobby
+  - pension_Plan_Upgrade
+
+savings:
+  - account_Savings_Joint_Chapters_Approver
+  - account_Savings_Joint_Chapters_Initiator
+  - add_Funds_Savings_Daily_Summary  # template: add_Funds_Savings_{plan_Period}_Summary
+  - automatic_Saving_Details_Page
+  - automatic_Withdrawal_Extra_Detail
+  - close_Savings_Daily_Summary  # template: close_Savings_{plan_Period}_Summary
+  - close_Savings_Monthly_Summary  # template: close_Savings_{plan_Period}_Summary
+  - close_Savings_Yearly_Summary  # template: close_Savings_{plan_Period}_Summary
+  - deposit_Lobby_Approval
+  - freeze_Deposit
+  - monthly_Saving_Details_Page
+  - pending_Saving_Error
+  - saving_Movements
+  - savings_Add_Funds_Amount
+  - savings_Automatic_Income_Percentage
+  - savings_Automatic_Limit_Saving
+  - savings_Automatic_One_Time_Deposit
+  - savings_Automatic_Open_Saving
+  - savings_Automatic_Summary
+  - savings_Edit_Savings_Name
+  - savings_Lobby
+  - savings_Monthly_Deposit_Day
+  - savings_Monthly_Edit_Deposit_Day
+  - savings_Monthly_Edit_Input_Amount
+  - savings_Monthly_Input_Amount
+  - savings_Monthly_One_Time_Deposit
+  - savings_Monthly_Summary
+  - savings_Plans_Catalog
+  - savings_Saving_Reason
+  - savings_Withdrawal_Amount
+  - savings_Yearly_Fixed_Input_Amount
+  - savings_Yearly_Floating_Input_Amount
+  - savings_Yearly_Summary
+  - withdrawal_Savings_Daily_Summary  # template: withdrawal_Savings_{plan_Period}_Summary
+  - withdrawal_Savings_Monthly_Summary  # template: withdrawal_Savings_{plan_Period}_Summary
+  - withdrawal_Savings_Yearly_Summary  # template: withdrawal_Savings_{plan_Period}_Summary
+  - yearly_Fixed_Saving_Details_Page
+  - yearly_Floating_Saving_Details_Page
+  - yearly_Withdrawal_Extra_Detail
+  - yearly_Withdrawal_Type
+
+securities:
+  - account_Securities_Joint_Chapters_Approver
+  - account_Securities_Joint_Chapters_Initiator
+  - account_Selection
+  - correlated_Order_Bottomsheet
+  - order_Type
+  - recurring_Orders_Extra_Details
+  - recurring_Orders_List
+  - securities
+  - securities_Asset
+  - securities_Asset_Etf_Comparison
+  - securities_Asset_Etf_Fundamental_Analysis
+  - securities_Asset_Etf_Holdings_Rating_Breakdown
+  - securities_Asset_Fundamental_Highlights
+  - securities_Asset_Fundamental_Summary
+  - securities_Asset_Stock_Analysis
+  - securities_Cboe_Document_Consent
+  - securities_Cboe_Explanation
+  - securities_Chapters
+  - securities_Complex_Instruments_Document_Consent
+  - securities_Complex_Instruments_Explanation
+  - securities_Consent_Pre_Market_Trading  # template: securities_Consent_{consent_Type}
+  - securities_Consent_Securities_Tase_Terms  # template: securities_Consent_{consent_Type}
+  - securities_Customer_Declaration_Il
+  - securities_Customer_Declaration_Us
+  - securities_Etf_Page  # template: securities_{instrument_Type}_Page
+  - securities_Extra_Details
+  - securities_Foreign_Funds_Page  # template: securities_{instrument_Type}_Page
+  - securities_Israeli_Residency_Declaration
+  - securities_Mutual_Funds_Page  # template: securities_{instrument_Type}_Page
+  - securities_Order_Details
+  - securities_Order_Expiration
+  - securities_Order_Placement_Buy_Recurring_Price
+  - securities_Order_Placement_Recurring_Schedule
+  - securities_Order_Placement_Recurring_Summary
+  - securities_Order_Set_Details
+  - securities_Order_Summary
+  - securities_Orderbook
+  - securities_Populars_Page
+  - securities_Recurring_Order_Details_Edit
+  - securities_Recurring_Order_Error
+  - securities_Search
+  - securities_Sector_Page
+  - securities_Stocks_Page  # template: securities_{instrument_Type}_Page
+  - securities_Store
+  - securities_Store_Popular_Etf_Recurring
+  - securities_Tase_Etf_Page  # template: securities_{instrument_Type}_Page
+  - securities_Trends
+  - securities_Watchlist
+  - securities_Yield_Calculator
+  - securities_Yield_Calculator_Legal_Terms
+  - trading_Phases_Bottom_Sheet
+
+settings:
+  - about
+  - account_Details
+  - concentration_Of_Balances
+  - coupon_Code_Benefit_Page
+  - coupon_Code_Lobby
+  - documents_And_Messages
+  - documents_Messages_Account_Holder
+  - documents_Messages_Transactions_Report
+  - friend_Invite_Page
+  - messages
+  - notification_Preferences
+  - onboarding_Add_Partner_Id_Expired_Check
+  - onboarding_Add_Partner_Invitee_Details
+  - onboarding_Add_Partner_Invitee_Phone_Number
+  - onboarding_Add_Partner_Invitee_Summary
+  - onboarding_Add_Partner_Uploading_Id_Appendix
+  - onboarding_Add_Partner_Who_Can_Open
+  - security_And_Privacy
+  - set_New_Password
+  - setting_Add_Partner_Id_Rejected_User
+  - setting_Main_Page
+  - settings_Fees
+
+subscriptions:
+  - onboarding_Plan_Comparison_Bottomsheet
+  - onboarding_Select_A_Plan_Success_Bottomsheet
+  - onboarding_Subscribed_Plan
+  - plan_One  # template: plan_{plan_Type}
+  - plan_One_Founder  # template: plan_{plan_Type}
+  - plan_One_Plus  # template: plan_{plan_Type}
+  - plan_One_Plus_Founder  # template: plan_{plan_Type}
+  - plan_Zero  # template: plan_{plan_Type}
+  - settings_End_Trial_Message
+  - settings_Plan_Comparison_Bottomsheet
+  - settings_Select_A_Plan_Success_Bottomsheet
+  - subscription_Onboarding
+  - subscription_Settings
